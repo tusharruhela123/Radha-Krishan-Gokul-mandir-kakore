@@ -1,7 +1,7 @@
 import "./DarshanRules.css";
 
 import mandir from "../assets/mandir.jpeg";
-import mangalAarthi from "../assets/Aarti/monday aarti.jpeg";
+import mangalAarthi from "../assets/aarti/monday aarti.jpeg";
 
 function DarshanRules() {
   const rules = [

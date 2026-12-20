@@ -7,9 +7,9 @@ import mandirPortion3 from "../assets/gallary/mandirPortion3.jpeg";
 import radhakrishan from "../assets/gallary/radhakrishan.jpeg";
 import radhakrishanmandir from "../assets/gallary/radha krishan mandir.jpeg";
 import radha from "../assets/gallary/radha.jpg";
-import sandhyaAarti from "../assets/Aarti/sandhya aarti.jpeg";
-import mondayAarti from "../assets/Aarti/monday aarti.jpeg";
-import mangalAarthi from "../assets/Aarti/mangal aarthi.jpg";
+import sandhyaAarti from "../assets/aarti/sandhya aarti.jpeg";
+import mondayAarti from "../assets/aarti/monday aarti.jpeg";
+import mangalAarthi from "../assets/aarti/mangal aarthi.jpg";
 
 import mahashivratri from "../assets/fastival/mahashivratri.jpeg";
 import bhandara from "../assets/fastival/bhandara.jpeg";
