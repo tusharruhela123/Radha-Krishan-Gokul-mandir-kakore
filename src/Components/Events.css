@@ -1,0 +1,618 @@
+.events-page {
+  background: #fffaf0;
+  color: #3d2819;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.events-hero {
+  min-height: 450px;
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-image:
+    url("/images/events-hero.jpg");
+
+  background-size: cover;
+  background-position: center;
+}
+
+.events-overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      rgba(35, 15, 5, 0.65),
+      rgba(35, 15, 5, 0.45)
+    );
+}
+
+.events-hero-content {
+  position: relative;
+  z-index: 2;
+
+  text-align: center;
+  color: white;
+
+  padding: 30px;
+}
+
+.events-hero-content span {
+  color: #ffd36a;
+
+  font-size: 18px;
+
+  letter-spacing: 3px;
+}
+
+.events-hero-content h1 {
+  margin: 18px 0;
+
+  font-family: Georgia, serif;
+
+  font-size: clamp(40px, 7vw, 72px);
+
+  line-height: 1.15;
+}
+
+.events-hero-content p {
+  font-size: 19px;
+
+  color: #fff3df;
+}
+
+
+/* =========================
+   HEADING
+========================= */
+
+.events-heading {
+  max-width: 760px;
+
+  margin: auto;
+
+  padding: 80px 25px 45px;
+
+  text-align: center;
+}
+
+.events-heading > span {
+  color: #b4660d;
+
+  font-weight: 700;
+
+  letter-spacing: 2px;
+}
+
+.events-heading h2 {
+  margin: 14px 0;
+
+  font-family: Georgia, serif;
+
+  font-size: 43px;
+
+  color: #6d3b08;
+}
+
+.events-heading strong {
+  color: #b4660d;
+}
+
+.events-heading p {
+  color: #756052;
+
+  line-height: 1.8;
+}
+
+
+/* =========================
+   FESTIVAL CARDS
+========================= */
+
+.festival-section {
+  max-width: 1150px;
+
+  margin: auto;
+
+  padding: 15px 25px 85px;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, 1fr);
+
+  gap: 30px;
+}
+
+.festival-card {
+  overflow: hidden;
+
+  border-radius: 24px;
+
+  background: white;
+
+  box-shadow:
+    0 10px 30px rgba(80, 45, 10, 0.12);
+
+  transition: 0.4s ease;
+}
+
+.festival-card:hover {
+  transform: translateY(-10px);
+
+  box-shadow:
+    0 20px 40px rgba(80, 45, 10, 0.2);
+}
+
+
+/* Image */
+
+.festival-image {
+  height: 330px;
+
+  position: relative;
+
+  overflow: hidden;
+}
+
+.festival-image img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  transition: transform 0.6s ease;
+}
+
+.festival-card:hover
+.festival-image img {
+  transform: scale(1.08);
+}
+
+
+/* Image Badge */
+
+.festival-badge {
+  position: absolute;
+
+  left: 20px;
+  bottom: 20px;
+
+  padding: 10px 17px;
+
+  border-radius: 30px;
+
+  background: rgba(255, 255, 255, 0.94);
+
+  color: #6d3b08;
+
+  font-weight: 700;
+
+  box-shadow:
+    0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+/* Content */
+
+.festival-content {
+  padding: 30px;
+}
+
+.festival-content > span {
+  color: #b4660d;
+
+  font-size: 13px;
+
+  font-weight: 700;
+}
+
+.festival-content h3 {
+  margin: 10px 0;
+
+  color: #6d3b08;
+
+  font-family: Georgia, serif;
+
+  font-size: 30px;
+}
+
+.festival-content p {
+  color: #756052;
+
+  line-height: 1.8;
+}
+
+.festival-content button {
+  margin-top: 12px;
+
+  border: none;
+
+  background: transparent;
+
+  color: #b4660d;
+
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+
+/* =========================
+   MAHADEV MAIN EVENT
+========================= */
+
+.mahadev-event {
+  max-width: 1200px;
+
+  margin: 0 auto 90px;
+
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  overflow: hidden;
+
+  border-radius: 28px;
+
+  background: #24160f;
+
+  box-shadow:
+    0 20px 50px rgba(40, 20, 5, 0.25);
+}
+
+
+/* Image */
+
+.mahadev-photo {
+  position: relative;
+
+  min-height: 650px;
+
+  overflow: hidden;
+}
+
+.mahadev-photo img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  transition: transform 0.7s ease;
+}
+
+.mahadev-event:hover
+.mahadev-photo img {
+  transform: scale(1.04);
+}
+
+.mahadev-photo-overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      to top,
+      rgba(20, 8, 2, 0.6),
+      transparent
+    );
+}
+
+
+/* Om */
+
+.om {
+  position: absolute;
+
+  top: 50%;
+  left: 50%;
+
+  transform: translate(-50%, -50%);
+
+  font-size: 145px;
+
+  color: #ffd36a;
+
+  text-shadow:
+    0 5px 35px rgba(255, 210, 80, 0.5);
+}
+
+
+/* Main badge */
+
+.main-badge {
+  position: absolute;
+
+  left: 25px;
+  top: 25px;
+
+  padding: 11px 18px;
+
+  border-radius: 30px;
+
+  background: #ffd36a;
+
+  color: #4b2900;
+
+  font-weight: 800;
+}
+
+
+/* Content */
+
+.mahadev-content {
+  padding: 60px 48px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  color: white;
+}
+
+.mahadev-small {
+  color: #ffd36a;
+
+  font-weight: 700;
+
+  letter-spacing: 1px;
+}
+
+.mahadev-content h2 {
+  margin: 14px 0 0;
+
+  font-family: Georgia, serif;
+
+  font-size: 62px;
+
+  color: white;
+}
+
+.mahadev-content h4 {
+  margin: 5px 0 20px;
+
+  color: #ffd36a;
+
+  font-family: Georgia, serif;
+
+  font-size: 26px;
+}
+
+.mahadev-content > p {
+  color: #e6d7c7;
+
+  line-height: 1.8;
+}
+
+
+/* Details */
+
+.mahadev-info {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap: 10px;
+
+  margin: 28px 0;
+}
+
+.mahadev-box {
+  padding: 16px;
+
+  border-radius: 14px;
+
+  background:
+    rgba(255, 255, 255, 0.07);
+}
+
+.mahadev-box span {
+  font-size: 25px;
+}
+
+.mahadev-box h5 {
+  margin: 8px 0;
+
+  color: #ffd36a;
+
+  font-size: 14px;
+}
+
+.mahadev-box p {
+  margin: 0;
+
+  color: #d8c8b8;
+
+  font-size: 12px;
+
+  line-height: 1.5;
+}
+
+
+/* Timing */
+
+.event-timing {
+  display: flex;
+
+  align-items: center;
+
+  gap: 15px;
+
+  padding: 16px;
+
+  border-radius: 14px;
+
+  background:
+    rgba(255, 255, 255, 0.07);
+}
+
+.event-timing > span {
+  font-size: 28px;
+}
+
+.event-timing strong {
+  color: #ffd36a;
+}
+
+.event-timing p {
+  margin: 5px 0 0;
+
+  color: #d8c8b8;
+
+  font-size: 13px;
+}
+
+
+/* Button */
+
+.mahadev-button {
+  align-self: flex-start;
+
+  margin-top: 25px;
+
+  padding: 15px 26px;
+
+  border: none;
+
+  border-radius: 30px;
+
+  background: #ffd36a;
+
+  color: #4b2900;
+
+  font-weight: 800;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.mahadev-button:hover {
+  transform: translateY(-4px);
+
+  box-shadow:
+    0 10px 25px rgba(255, 211, 106, 0.3);
+}
+
+
+/* =========================
+   BOTTOM
+========================= */
+
+.events-bottom {
+  max-width: 800px;
+
+  margin: auto;
+
+  padding: 10px 25px 90px;
+
+  text-align: center;
+}
+
+.events-bottom div {
+  font-size: 45px;
+}
+
+.events-bottom h2 {
+  color: #6d3b08;
+
+  font-family: Georgia, serif;
+
+  font-size: 36px;
+}
+
+.events-bottom p {
+  color: #756052;
+
+  line-height: 1.8;
+}
+
+.events-bottom span {
+  display: block;
+
+  margin-top: 18px;
+
+  color: #b4660d;
+
+  font-weight: 700;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+  .festival-section {
+    grid-template-columns: 1fr;
+  }
+
+  .mahadev-event {
+    margin: 0 20px 70px;
+
+    grid-template-columns: 1fr;
+  }
+
+  .mahadev-photo {
+    min-height: 480px;
+  }
+
+}
+
+
+@media (max-width: 600px) {
+
+  .events-hero {
+    min-height: 350px;
+  }
+
+  .events-heading {
+    padding-top: 60px;
+  }
+
+  .events-heading h2 {
+    font-size: 34px;
+  }
+
+  .festival-section {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .festival-image {
+    height: 250px;
+  }
+
+  .festival-content {
+    padding: 24px;
+  }
+
+  .mahadev-event {
+    margin-left: 16px;
+    margin-right: 16px;
+  }
+
+  .mahadev-content {
+    padding: 40px 25px;
+  }
+
+  .mahadev-content h2 {
+    font-size: 46px;
+  }
+
+  .mahadev-info {
+    grid-template-columns: 1fr;
+  }
+
+}

@@ -1,0 +1,82 @@
+.prasad-page {
+  min-height: 100vh;
+  background: #fff8ed;
+  padding: 40px 20px;
+}
+
+.prasad-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.prasad-header h1 {
+  color: #b45309;
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.prasad-header p {
+  color: #666;
+  font-size: 17px;
+}
+
+.prasad-list {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.prasad-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.prasad-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.prasad-content {
+  padding: 20px;
+}
+
+.prasad-content h2 {
+  color: #7c2d12;
+  margin: 0 0 10px;
+}
+
+.prasad-content p {
+  font-size: 20px;
+  font-weight: bold;
+  color: #d97706;
+}
+
+.prasad-content button {
+  border: none;
+  background: #ea580c;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.prasad-content button:hover {
+  background: #c2410c;
+}
+
+@media (max-width: 768px) {
+  .prasad-list {
+    grid-template-columns: 1fr;
+  }
+
+  .prasad-header h1 {
+    font-size: 28px;
+  }
+}

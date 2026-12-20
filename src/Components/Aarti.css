@@ -1,0 +1,472 @@
+.aarti-page {
+  background: #fffaf0;
+  color: #3d2819;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.aarti-hero {
+  position: relative;
+
+  min-height: 430px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-image: url("/images/aarti-hero.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.aarti-overlay {
+  position: absolute;
+  inset: 0;
+
+  background: rgba(30, 15, 5, 0.58);
+}
+
+.aarti-hero-content {
+  position: relative;
+  z-index: 2;
+
+  text-align: center;
+  color: white;
+
+  padding: 30px;
+}
+
+.aarti-hero-content span {
+  color: #ffd36a;
+  font-size: 18px;
+  letter-spacing: 3px;
+}
+
+.aarti-hero-content h1 {
+  margin: 15px 0;
+
+  font-family: Georgia, serif;
+
+  font-size: clamp(45px, 7vw, 75px);
+}
+
+.aarti-hero-content p {
+  font-size: 19px;
+}
+
+
+/* =========================
+   DAILY AARTI
+========================= */
+
+.daily-aarti {
+  max-width: 1250px;
+
+  margin: auto;
+
+  padding: 80px 25px;
+}
+
+.section-title {
+  text-align: center;
+
+  max-width: 700px;
+
+  margin: 0 auto 50px;
+}
+
+.section-title > span {
+  color: #c47716;
+
+  font-weight: 700;
+}
+
+.section-title h2 {
+  margin: 10px 0;
+
+  font-family: Georgia, serif;
+
+  font-size: 42px;
+
+  color: #6d3b08;
+}
+
+.section-title p {
+  color: #745e4c;
+
+  line-height: 1.7;
+}
+
+
+/* =========================
+   AARTI CARDS
+========================= */
+
+.aarti-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, 1fr);
+
+  gap: 25px;
+}
+
+.aarti-card {
+  overflow: hidden;
+
+  background: white;
+
+  border-radius: 18px;
+
+  box-shadow:
+    0 8px 25px rgba(90, 50, 10, 0.12);
+
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.aarti-card:hover {
+  transform: translateY(-10px);
+
+  box-shadow:
+    0 18px 35px rgba(90, 50, 10, 0.18);
+}
+
+
+/* Image */
+
+.aarti-image {
+  position: relative;
+
+  height: 230px;
+
+  overflow: hidden;
+}
+
+.aarti-image img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  transition: transform 0.5s ease;
+}
+
+.aarti-card:hover img {
+  transform: scale(1.08);
+}
+
+
+/* Time */
+
+.aarti-time {
+  position: absolute;
+
+  bottom: 12px;
+  left: 12px;
+
+  padding: 8px 14px;
+
+  border-radius: 30px;
+
+  color: #4b2900;
+
+  background: #ffd36a;
+
+  font-weight: 700;
+
+  font-size: 13px;
+}
+
+
+/* Content */
+
+.aarti-content {
+  padding: 22px;
+}
+
+.aarti-content h3 {
+  margin: 0 0 10px;
+
+  color: #713d08;
+
+  font-family: Georgia, serif;
+
+  font-size: 23px;
+}
+
+.aarti-content p {
+  min-height: 55px;
+
+  color: #756052;
+
+  line-height: 1.6;
+
+  font-size: 14px;
+}
+
+.aarti-content button {
+  border: none;
+
+  background: none;
+
+  padding: 0;
+
+  color: #b4660d;
+
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+
+/* =========================
+   MAHAKAL SECTION
+========================= */
+
+.mahakal-section {
+  max-width: 1200px;
+
+  margin: 20px auto 90px;
+
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  align-items: stretch;
+
+  overflow: hidden;
+
+  border-radius: 25px;
+
+  background: #2c1b12;
+
+  box-shadow:
+    0 15px 40px rgba(50, 25, 10, 0.2);
+}
+
+.mahakal-image {
+  min-height: 500px;
+}
+
+.mahakal-image img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+}
+
+.mahakal-content {
+  padding: 55px 45px;
+
+  color: white;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+}
+
+.special-tag {
+  color: #ffd36a;
+
+  font-weight: 700;
+
+  letter-spacing: 2px;
+}
+
+.mahakal-content h2 {
+  margin: 18px 0;
+
+  font-family: Georgia, serif;
+
+  font-size: 43px;
+
+  line-height: 1.2;
+}
+
+.mahakal-content h2 span {
+  display: block;
+
+  color: #ffd36a;
+}
+
+.mahakal-content > p {
+  color: #e8d8c7;
+
+  line-height: 1.8;
+}
+
+
+/* Details */
+
+.mahakal-details {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap: 12px;
+
+  margin: 30px 0;
+}
+
+.mahakal-details div {
+  padding: 15px;
+
+  border-radius: 12px;
+
+  background: rgba(255,255,255,0.08);
+}
+
+.mahakal-details span {
+  display: block;
+
+  font-size: 24px;
+
+  margin-bottom: 8px;
+}
+
+.mahakal-details strong {
+  font-size: 13px;
+
+  color: #ffd36a;
+}
+
+.mahakal-details p {
+  margin: 5px 0 0;
+
+  font-size: 12px;
+
+  color: #dfd0c0;
+}
+
+
+/* Button */
+
+.mahakal-btn {
+  align-self: flex-start;
+
+  padding: 14px 25px;
+
+  border: none;
+
+  border-radius: 30px;
+
+  background: #ffd36a;
+
+  color: #4b2900;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.mahakal-btn:hover {
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 8px 20px rgba(255, 211, 106, 0.25);
+}
+
+
+/* =========================
+   MESSAGE
+========================= */
+
+.aarti-message {
+  max-width: 800px;
+
+  margin: 0 auto;
+
+  padding: 70px 25px;
+
+  text-align: center;
+}
+
+.message-icon {
+  font-size: 45px;
+}
+
+.aarti-message h2 {
+  margin: 15px 0;
+
+  color: #6d3b08;
+
+  font-family: Georgia, serif;
+
+  font-size: 35px;
+}
+
+.aarti-message p {
+  line-height: 1.8;
+
+  color: #745e4c;
+}
+
+.aarti-message span {
+  display: block;
+
+  margin-top: 20px;
+
+  color: #b4660d;
+
+  font-weight: 700;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1000px) {
+
+  .aarti-grid {
+    grid-template-columns:
+      repeat(2, 1fr);
+  }
+
+  .mahakal-section {
+    margin: 20px 25px 70px;
+  }
+}
+
+
+@media (max-width: 700px) {
+
+  .aarti-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mahakal-section {
+    grid-template-columns: 1fr;
+  }
+
+  .mahakal-image {
+    min-height: 350px;
+  }
+
+  .mahakal-content {
+    padding: 40px 25px;
+  }
+
+  .mahakal-content h2 {
+    font-size: 34px;
+  }
+
+  .mahakal-details {
+    grid-template-columns: 1fr;
+  }
+
+  .aarti-hero {
+    min-height: 350px;
+  }
+
+}

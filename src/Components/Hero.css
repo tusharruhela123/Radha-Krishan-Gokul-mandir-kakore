@@ -1,0 +1,421 @@
+.hero {
+  position: relative;
+
+  width: 100%;
+  min-height: calc(100vh - 82px);
+
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+}
+
+
+/* =========================
+   OVERLAY
+========================= */
+
+.hero-overlay {
+  position: absolute;
+
+  inset: 0;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(25, 12, 4, 0.78),
+      rgba(25, 12, 4, 0.35),
+      rgba(25, 12, 4, 0.55)
+    );
+}
+
+
+/* =========================
+   HERO CONTENT
+========================= */
+
+.hero-content {
+  position: relative;
+
+  z-index: 2;
+
+  max-width: 900px;
+
+  padding: 40px 20px;
+
+  text-align: center;
+
+  color: white;
+
+  animation: heroAppear 1.2s ease forwards;
+}
+
+
+.hero-small {
+  margin-bottom: 15px;
+
+  font-size: 18px;
+
+  letter-spacing: 4px;
+
+  color: #ffd77a;
+
+  animation: fadeDown 1s ease;
+}
+
+
+.hero h1 {
+  margin: 0;
+
+  font-family: Georgia, serif;
+
+  font-size: clamp(45px, 7vw, 85px);
+
+  line-height: 1.05;
+
+  font-weight: 700;
+
+  text-shadow:
+    0 5px 20px rgba(0, 0, 0, 0.5);
+
+  animation: titleZoom 1.2s ease;
+}
+
+
+.hero h1 span {
+  display: block;
+
+  margin-top: 10px;
+
+  font-size: clamp(28px, 4vw, 52px);
+
+  color: #ffd36a;
+}
+
+
+/* =========================
+   LINE
+========================= */
+
+.hero-line {
+  width: 100px;
+  height: 3px;
+
+  margin: 25px auto;
+
+  border-radius: 20px;
+
+  background: #ffd36a;
+
+  animation: lineGrow 1.2s ease;
+}
+
+
+.hero-description {
+  max-width: 650px;
+
+  margin: auto;
+
+  font-size: 20px;
+
+  line-height: 1.7;
+
+  color: #fff8e8;
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+.hero-buttons {
+  display: flex;
+
+  justify-content: center;
+
+  gap: 18px;
+
+  margin-top: 35px;
+}
+
+
+.hero-btn {
+  position: relative;
+
+  padding: 14px 28px;
+
+  border-radius: 50px;
+
+  text-decoration: none;
+
+  font-size: 15px;
+
+  font-weight: 700;
+
+  overflow: hidden;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+
+/* Primary */
+
+.primary-btn {
+  color: #4d2900;
+
+  background: #ffd36a;
+
+  box-shadow:
+    0 8px 25px rgba(255, 190, 50, 0.35);
+}
+
+
+.primary-btn:hover {
+  transform: translateY(-4px) scale(1.03);
+
+  box-shadow:
+    0 12px 30px rgba(255, 190, 50, 0.5);
+}
+
+
+/* Secondary */
+
+.secondary-btn {
+  color: white;
+
+  border: 1px solid rgba(255, 255, 255, 0.6);
+
+  background: rgba(255, 255, 255, 0.08);
+
+  backdrop-filter: blur(8px);
+}
+
+
+.secondary-btn:hover {
+  transform: translateY(-4px);
+
+  background: rgba(255, 255, 255, 0.18);
+
+  border-color: #ffd36a;
+}
+
+
+/* =========================
+   FLOATING DIYA
+========================= */
+
+.diya {
+  position: absolute;
+
+  z-index: 2;
+
+  font-size: 35px;
+
+  opacity: 0.8;
+
+  filter: drop-shadow(
+    0 0 12px rgba(255, 180, 50, 0.8)
+  );
+
+  animation: diyaFloat 4s ease-in-out infinite;
+}
+
+
+.diya-one {
+  left: 8%;
+
+  top: 30%;
+}
+
+
+.diya-two {
+  right: 8%;
+
+  top: 60%;
+
+  animation-delay: 1.5s;
+}
+
+
+/* =========================
+   SCROLL DOWN
+========================= */
+
+.scroll-down {
+  position: absolute;
+
+  z-index: 3;
+
+  bottom: 25px;
+
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  color: white;
+
+  text-align: center;
+
+  font-size: 12px;
+
+  opacity: 0.8;
+
+  animation: scrollBounce 2s infinite;
+}
+
+
+.scroll-down div {
+  margin-top: 5px;
+
+  font-size: 22px;
+}
+
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes heroAppear {
+
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+
+@keyframes fadeDown {
+
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+
+@keyframes titleZoom {
+
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+}
+
+
+@keyframes lineGrow {
+
+  from {
+    width: 0;
+  }
+
+  to {
+    width: 100px;
+  }
+
+}
+
+
+@keyframes diyaFloat {
+
+  0% {
+    transform: translateY(0) rotate(-5deg);
+  }
+
+  50% {
+    transform: translateY(-18px) rotate(5deg);
+  }
+
+  100% {
+    transform: translateY(0) rotate(-5deg);
+  }
+
+}
+
+
+@keyframes scrollBounce {
+
+  0%,
+  100% {
+    transform: translateX(-50%) translateY(0);
+  }
+
+  50% {
+    transform: translateX(-50%) translateY(8px);
+  }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+  .hero {
+    min-height: calc(100vh - 72px);
+
+    background-position: center;
+  }
+
+  .hero-content {
+    padding: 30px 18px;
+  }
+
+  .hero-small {
+    font-size: 14px;
+
+    letter-spacing: 3px;
+  }
+
+  .hero-description {
+    font-size: 16px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 12px;
+  }
+
+  .hero-btn {
+    width: 220px;
+
+    text-align: center;
+  }
+
+  .diya {
+    font-size: 25px;
+  }
+
+  .scroll-down {
+    bottom: 15px;
+  }
+
+}
